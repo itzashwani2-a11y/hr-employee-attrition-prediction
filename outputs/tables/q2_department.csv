@@ -1,0 +1,7 @@
+department,employees,attrited,attrition_rate_pct,attrition_rank
+Customer Support,1999,569,28.5,1
+Sales,2201,558,25.4,2
+Operations,1455,360,24.7,3
+Engineering,2782,672,24.2,4
+HR,612,146,23.9,5
+Finance,951,221,23.2,6
